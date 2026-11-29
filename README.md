@@ -1,6 +1,8 @@
 
 # Hi, my name is Georgette 👋
 
+[Visit the website version of this repo!](https://ggreborio.github.io/)
+
 Master's student in Health Data Science (BA in Psychology, minors in Computer
 Science and Health Studies). I use data to study health behavior and outcomes,
 and I'm interested in hospital outcomes, data privacy and social health disparities.
