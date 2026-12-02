@@ -11,7 +11,7 @@ and I'm interested in hospital outcomes, data privacy and social health disparit
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/georgettegreborio/) · georgette.greborio@outlook.com
 
-### IN PROGRESS: Behavior Data Analysis in a Public School Setting [view in progress](behavior-data-portfolio) · [notebook](behavior-data-portfolio/analysis.ipynb)
+### IN PROGRESS: Behavior Data Analysis in a Public School Setting [view in progress](behavior-data-portfolio) · [notebook](https://github.com/ggreborio/ggreborio/blob/main/behavior-data-portfolio/behvaior-data.ipynb)
 ##### Working as a Registered Behavior Technician in public schools, I tracked daily behavior data for a student in a general education classroom, and the visualized data was used to support a request for a more specialized placement. To recreate that work for my portfolio without any real student information, I had Claude write Python script that generates a fully synthetic dataset for a fictional student and then I wrote code to analyze it in Jupyter with pandas, matplotlib, and seaborn. The data covers 50 school days of off-task behavior, demand refusal, elopement, and unsafe physical behavior, along with reinforcer points, a low demand day indicator, and progress on three IEP-style goals measured against an 80% mastery threshold. Currently reshaping, visualizing and analyzing data against IEP goals.
 
 ### ED Triage and ICU Admission Analysis [project folder](NHAMCS%20Project) · [full analysis](NHAMCS%20Project/nhamcs_analysis.pdf)
