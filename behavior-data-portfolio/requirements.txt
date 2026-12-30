@@ -31,6 +31,7 @@ Pygments==2.21.0
 pyparsing==3.3.3
 python-dateutil==4.0.0
 pyzmq==27.2.0
+scipy==1.18.1
 seaborn==0.13.2
 stack-data==0.6.3
 tornado==6.6
